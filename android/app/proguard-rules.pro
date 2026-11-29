@@ -8,3 +8,6 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # Add any project specific keep options here:
+
+# react-native-config는 BuildConfig를 리플렉션으로 읽는다. 이름이 바뀌거나 지워지면 ENV 등 설정값이 비어 버린다.
+-keep class com.popomobile.BuildConfig { *; }
