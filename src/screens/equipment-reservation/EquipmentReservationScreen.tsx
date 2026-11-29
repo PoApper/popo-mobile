@@ -262,6 +262,7 @@ const EquipmentReservationScreen = ({
           disabled={isAfterMax}
           onPress={() => onPress?.(date)}
           accessibilityRole="button"
+          testID={`calendar-day-${date.dateString}`}
           style={{
             alignSelf: 'center',
             width: 32,
