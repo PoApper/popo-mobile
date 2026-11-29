@@ -38,6 +38,13 @@ tags:
     element: '010-xxxx-xxxx'
     direction: DOWN
     centerElement: true
+# 신청서를 맨 아래까지 올린다. 공지가 화면 밖으로 나가고, 제출 버튼까지 보이게 된다.
+# Android는 입력칸 위에서 시작한 끌기로는 신청서가 스크롤되지 않아(화면 가운데에 입력칸이 오면
+# scrollUntilVisible이 멈춘다), 입력칸이 아닌 전화번호 라벨을 잡고 끈다.
+- swipe:
+    from:
+      text: "${LANGUAGE == 'en' ? 'Phone .' : '전화번호 .'}"
+    direction: UP
 # 장비 선택 목록: 어떤 장비가 이미 예약됐는지 구분되는지 본다.
 - scrollUntilVisible:
     element: "${LANGUAGE == 'en' ? 'Select equipment to reserve.' : '예약할 장비들을 선택해주세요.'}"
@@ -46,6 +53,8 @@ tags:
 - tapOn: "${LANGUAGE == 'en' ? 'Select equipment to reserve.' : '예약할 장비들을 선택해주세요.'}"
 - waitForAnimationToEnd:
     timeout: 5000
+# 공지의 담당자 전화번호가 목록 뒤로 비치면 캡처하지 않고 실패시킨다(레포가 public).
+- assertNotVisible: '.*01[0-9]-[0-9]{3,4}-[0-9]{4}.*'
 - takeScreenshot: usability-equipment-4-picker-${LANGUAGE}
 # 목록을 닫는 버튼은 '확인'(common.confirm)이다.
 - tapOn: "${LANGUAGE == 'en' ? 'OK' : '확인'}"
