@@ -1,0 +1,18 @@
+# 내 정보 맨 아래: 앱 정보 → 로그아웃 → 회원 탈퇴(텍스트 링크) 순서와, 링크가 탈퇴 화면을 여는지 확인한다.
+# 탈퇴 화면에서는 아무것도 누르지 않는다.
+appId: ${APP_ID}
+name: my-info-bottom
+---
+- runFlow: ../common/launch.yaml
+- runFlow: ../common/set-language.yaml
+- scrollUntilVisible:
+    element: "${LANGUAGE == 'en' ? 'Delete account' : '회원 탈퇴'}"
+    direction: DOWN
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: auth-my-info-bottom-${LANGUAGE}
+- tapOn: "${LANGUAGE == 'en' ? 'Delete account' : '회원 탈퇴'}"
+- extendedWaitUntil:
+    visible: "${LANGUAGE == 'en' ? 'Permanently delete your account' : '계정을 영구적으로 삭제합니다'}"
+    timeout: 5000
+- takeScreenshot: auth-leave-screen-${LANGUAGE}

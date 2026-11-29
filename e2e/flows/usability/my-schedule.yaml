@@ -1,0 +1,22 @@
+# [기준 경로 T4] 내 일정 확인: 내가 신청한 장소·장비 예약과 참여 중인 카풀을 본다.
+# 최소 조작 3회: 1 내 일정 탭  2 장비 예약 탭  3 택시 카풀 탭
+# 최소 화면 R=2: 홈 → 내 일정
+appId: ${APP_ID}
+name: usability-my-schedule
+tags:
+  - usability
+---
+- runFlow: ../common/usability-start.yaml
+- tapOn:
+    id: tab-my-reservation
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-schedule-1-place-${LANGUAGE}
+- tapOn: "${LANGUAGE == 'en' ? 'Equipment' : '장비 예약'}"
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-schedule-2-equipment-${LANGUAGE}
+- tapOn: "${LANGUAGE == 'en' ? 'Taxi' : '택시 카풀'}"
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-schedule-3-taxi-${LANGUAGE}

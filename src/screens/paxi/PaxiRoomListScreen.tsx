@@ -314,6 +314,9 @@ const PaxiRoomListScreen = ({navigation}: PaxiRoomListScreenProps) => {
               backgroundColor: isDarkMode ? '#444444' : '#222222',
             },
           ]}
+          testID="paxi-create-room"
+          accessibilityRole="button"
+          accessibilityLabel={t('paxi.form.createTitle')}
           onPress={() => navigation.navigate('CreatePaxiRoomScreen')}>
           <Icon
             name="add"

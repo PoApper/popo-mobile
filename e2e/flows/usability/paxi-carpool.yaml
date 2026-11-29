@@ -1,0 +1,95 @@
+# [기준 경로 T3] 택시 카풀(Paxi)
+# T3a 찾기 — 최소 조작 4회: 1 Paxi 탭  2 도착지 필터 열기  3 'KTX 포항역'  4 방 카드(→ 입장 확인 창)
+#             최소 화면 R=3: 홈 → 방 목록 → 입장 확인 창
+# T3b 모집 — 최소 조작 10회: 1 Paxi 탭  2 + 버튼  3 방 제목  4·5 출발지 열기·선택  6·7 도착지 열기·선택
+#             8 날짜  9 출발 시각  10 방 생성하기
+#             최소 화면 R=3: 홈 → 방 목록 → 방 생성
+#
+# dev 서버는 공용이므로 '입장하기'와 '방 생성하기'는 누르지 않는다.
+# 방 카드(T3a-4)는 방이 있어야만 재현되므로 흐름에서는 목록 캡처까지만 한다.
+appId: ${APP_ID}
+name: usability-paxi-carpool
+tags:
+  - usability
+---
+- runFlow: ../common/usability-start.yaml
+- tapOn:
+    id: tab-paxi
+- extendedWaitUntil:
+    notVisible:
+      id: paxi-room-list-loading
+    timeout: 10000
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-paxi-1-room-list-${LANGUAGE}
+# T3a: 도착지 필터
+# iOS는 필터 버튼의 문구와 화살표 아이콘을 한 라벨로 합치므로 앞부분만 맞춘다.
+- tapOn: "${LANGUAGE == 'en' ? 'To.*' : '도착지.*'}"
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: usability-paxi-2-arrival-filter-${LANGUAGE}
+# iOS는 드롭다운 항목 전체가 화면 크기의 접근성 요소 하나로 합쳐져 항목을 문구로 누를 수 없다
+# (DropdownFilter의 TouchableWithoutFeedback, 스크린리더로는 항목을 고를 수 없는 문제).
+# 고쳐지기 전까지 iOS는 좌표로 누르고, 필터 버튼 문구로 맞게 골랐는지 확인한다.
+- runFlow:
+    when:
+      platform: iOS
+    commands:
+      - tapOn:
+          point: '50%,40%'
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - tapOn: "${LANGUAGE == 'en' ? 'KTX Pohang' : 'KTX 포항역'}"
+- waitForAnimationToEnd:
+    timeout: 5000
+- assertVisible: "${LANGUAGE == 'en' ? 'KTX Pohang.*' : 'KTX 포항역.*'}"
+- takeScreenshot: usability-paxi-3-filtered-${LANGUAGE}
+# T3b: 모집(방 만들기). + 버튼에는 문구가 없어 testID로 누른다.
+- tapOn:
+    id: paxi-create-room
+- extendedWaitUntil:
+    visible: "${LANGUAGE == 'en' ? '.*Enter a title.*' : '.*제목을 입력해주세요.*'}"
+    timeout: 10000
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-paxi-4-create-form-${LANGUAGE}
+- tapOn: "${LANGUAGE == 'en' ? '.*Where from.*' : '.*어디서 출발하시나요.*'}"
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: usability-paxi-5-departure-options-${LANGUAGE}
+# 출발지·도착지 목록도 iOS에서는 한 요소로 합쳐져 좌표로 누른다(위 필터와 같은 문제).
+- runFlow:
+    when:
+      platform: iOS
+    commands:
+      - tapOn:
+          point: '50%,37%'
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - tapOn: "${LANGUAGE == 'en' ? 'Jigok Center' : '지곡회관'}"
+# 고른 값 뒤에 화살표 아이콘 글리프가 붙는다.
+- assertVisible: "${LANGUAGE == 'en' ? 'Jigok Center.*' : '지곡회관.*'}"
+- tapOn: "${LANGUAGE == 'en' ? '.*Where to.*' : '.*어디로 떠나시나요.*'}"
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: usability-paxi-5b-arrival-options-${LANGUAGE}
+- runFlow:
+    when:
+      platform: iOS
+    commands:
+      # 도착지 목록에서는 고른 출발지가 빠져 'KTX 포항역'이 세 번째다.
+      - tapOn:
+          point: '50%,52%'
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - tapOn: "${LANGUAGE == 'en' ? 'KTX Pohang' : 'KTX 포항역'}"
+- assertVisible: "${LANGUAGE == 'en' ? 'KTX Pohang.*' : 'KTX 포항역.*'}"
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: usability-paxi-6-create-filled-${LANGUAGE}

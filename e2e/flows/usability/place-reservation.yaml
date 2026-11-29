@@ -1,0 +1,62 @@
+# [기준 경로 T1] 장소 예약: 장소 → 날짜 → 신청서 → '예약하기'
+# 최소 조작 10회(홈에서 시작):
+#   1 장소 예약  2 장소 카드  3 날짜  4 예약 신청하기
+#   5 전화번호  6 예약 제목  7 설명  8 시작 시각  9 종료 시각  10 예약하기
+# 최소 화면 R=4: 홈 → 장소 목록 → 장소 상세(달력) → 신청서
+#
+# 이 흐름은 화면 이동(1~4)만 재현하고, 빈 신청서로 '예약하기'를 눌러 검증 메시지를 확인한다.
+# 시각 선택기(8·9)는 플랫폼마다 달라 흐름으로 돌리지 않는다. 빈 신청서라 실제 예약은 생기지 않는다.
+appId: ${APP_ID}
+name: usability-place-reservation
+tags:
+  - usability
+---
+- runFlow: ../common/usability-start.yaml
+- tapOn:
+    id: home-service-place-reservation
+- extendedWaitUntil:
+    visible:
+      id: place-item
+    timeout: 10000
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-place-1-list-${LANGUAGE}
+- tapOn:
+    id: place-item
+    index: 0
+# 오늘 날짜 칸(testID: calendar-day-YYYY-MM-DD). 지난 날짜는 신청 버튼이 막힌다.
+- evalScript: ${output.today = (function () { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); })()}
+# Android는 사진 때문에 달력이 첫 화면 아래에 있다. 보일 때까지 내린다.
+- scrollUntilVisible:
+    element:
+      id: calendar-day-${output.today}
+    direction: DOWN
+    centerElement: true
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-place-2-detail-before-date-${LANGUAGE}
+- tapOn:
+    id: calendar-day-${output.today}
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-place-3-detail-date-selected-${LANGUAGE}
+- tapOn: "${LANGUAGE == 'en' ? 'Request reservation' : '예약 신청하기'}"
+- extendedWaitUntil:
+    visible: '010-xxxx-xxxx'
+    timeout: 10000
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-place-4-form-${LANGUAGE}
+# 빈 신청서 제출: 어떤 검증 메시지가 어떤 순서로 뜨는지 본다(H5 오류 예방, H9 오류 복구).
+- scrollUntilVisible:
+    element: "${LANGUAGE == 'en' ? 'Reserve' : '예약하기'}"
+    direction: DOWN
+    centerElement: true
+- tapOn: "${LANGUAGE == 'en' ? 'Reserve' : '예약하기'}"
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: usability-place-5-empty-submit-alert-${LANGUAGE}
+# RN Alert 기본 버튼은 'OK'
+- tapOn:
+    text: 'OK'
+    optional: true

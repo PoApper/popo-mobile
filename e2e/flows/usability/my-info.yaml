@@ -1,0 +1,27 @@
+# [기준 경로 T5] 내 정보: 가입일을 확인하고, 택시비 정산에 쓸 계좌 화면을 연다.
+# 최소 조작 2회(+스크롤): 1 내 정보 탭  (스크롤)  2 등록 계좌의 등록/수정
+# 최소 화면 R=3: 홈 → 내 정보 → 계좌 정보
+appId: ${APP_ID}
+name: usability-my-info
+tags:
+  - usability
+---
+- runFlow: ../common/usability-start.yaml
+- tapOn:
+    id: tab-my-info
+# 포커스될 때 데이터를 다시 받아 그리므로 기다린다.
+# 화면 맨 위에는 테스트 계정 이메일이 보여 캡처하지 않는다(레포가 public).
+- waitForAnimationToEnd:
+    timeout: 5000
+- scrollUntilVisible:
+    element: "${LANGUAGE == 'en' ? 'Bank account' : '등록 계좌'}"
+    direction: DOWN
+    centerElement: true
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: usability-myinfo-2-paxi-section-${LANGUAGE}
+# 계좌가 없으면 '등록', 있으면 '수정'
+- tapOn: "${LANGUAGE == 'en' ? '(Add|Edit)' : '(등록|수정)'}"
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-myinfo-3-account-${LANGUAGE}
