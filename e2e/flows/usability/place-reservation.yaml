@@ -26,10 +26,12 @@ tags:
     index: 0
 # 오늘 날짜 칸(testID: calendar-day-YYYY-MM-DD). 지난 날짜는 신청 버튼이 막힌다.
 - evalScript: ${output.today = (function () { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); })()}
-- extendedWaitUntil:
-    visible:
+# Android는 사진 때문에 달력이 첫 화면 아래에 있다. 보일 때까지 내린다.
+- scrollUntilVisible:
+    element:
       id: calendar-day-${output.today}
-    timeout: 10000
+    direction: DOWN
+    centerElement: true
 - waitForAnimationToEnd:
     timeout: 5000
 - takeScreenshot: usability-place-2-detail-before-date-${LANGUAGE}
