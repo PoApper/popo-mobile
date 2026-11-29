@@ -1,0 +1,11 @@
+# 사용성 평가 시작점: 로그인·언어 설정 후 홈 탭에 둔다.
+# 블라인드 평가 전에 오케스트레이터가 CLI로 한 번 돌린다(에이전트는 계정을 보지 않는다).
+appId: ${APP_ID}
+name: usability-start
+---
+- runFlow: launch.yaml
+- runFlow: set-language.yaml
+- tapOn:
+    id: tab-home
+- waitForAnimationToEnd:
+    timeout: 5000

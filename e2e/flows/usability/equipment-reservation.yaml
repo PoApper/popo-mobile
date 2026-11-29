@@ -1,0 +1,63 @@
+# [기준 경로 T2] 장비 예약: 소속 단체 → 날짜 → 신청서(장비 선택 포함) → '예약 생성하기'
+# 최소 조작 12회(홈에서 시작, 기본 탭인 동아리연합회 장비 기준):
+#   1 장비 예약  2 날짜  3 예약 신청하기
+#   4 전화번호  5 예약 제목  6 설명  7 장비 선택 열기  8 장비 고르기  9 목록 닫기(확인)
+#   10 시작 시각  11 종료 시각  12 예약 생성하기
+#   (생활관자치회 장비면 단체 탭 1회 추가)
+# 최소 화면 R=4: 홈 → 장비 예약(달력) → 신청서 → 장비 선택 목록
+#
+# 화면 이동(1~3)과 장비 선택 목록 열기(7)까지 재현하고, 빈 신청서 제출 검증 메시지를 확인한다.
+appId: ${APP_ID}
+name: usability-equipment-reservation
+tags:
+  - usability
+---
+- runFlow: ../common/usability-start.yaml
+- tapOn:
+    id: home-service-equip-reservation
+- evalScript: ${output.today = (function () { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); })()}
+- extendedWaitUntil:
+    visible:
+      id: calendar-day-${output.today}
+    timeout: 10000
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-equipment-1-calendar-${LANGUAGE}
+- tapOn:
+    id: calendar-day-${output.today}
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-equipment-2-date-selected-${LANGUAGE}
+- scrollUntilVisible:
+    element: "${LANGUAGE == 'en' ? 'Request reservation' : '예약 신청하기'}"
+    direction: DOWN
+- tapOn: "${LANGUAGE == 'en' ? 'Request reservation' : '예약 신청하기'}"
+# 영어 공지는 길어서 전화번호 칸이 첫 화면 아래로 밀린다. 보일 때까지 내린다.
+# 신청서 맨 위 공지에는 담당자 이름·연락처·계좌가 있어 여기서는 캡처하지 않는다(레포가 public).
+- scrollUntilVisible:
+    element: '010-xxxx-xxxx'
+    direction: DOWN
+    centerElement: true
+# 장비 선택 목록: 어떤 장비가 이미 예약됐는지 구분되는지 본다.
+- scrollUntilVisible:
+    element: "${LANGUAGE == 'en' ? 'Select equipment to reserve.' : '예약할 장비들을 선택해주세요.'}"
+    direction: DOWN
+    centerElement: true
+- tapOn: "${LANGUAGE == 'en' ? 'Select equipment to reserve.' : '예약할 장비들을 선택해주세요.'}"
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: usability-equipment-4-picker-${LANGUAGE}
+# 목록을 닫는 버튼은 '확인'(common.confirm)이다.
+- tapOn: "${LANGUAGE == 'en' ? 'OK' : '확인'}"
+# 빈 신청서 제출
+- scrollUntilVisible:
+    element: "${LANGUAGE == 'en' ? 'Create reservation' : '예약 생성하기'}"
+    direction: DOWN
+    centerElement: true
+- tapOn: "${LANGUAGE == 'en' ? 'Create reservation' : '예약 생성하기'}"
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: usability-equipment-5-empty-submit-alert-${LANGUAGE}
+- tapOn:
+    text: 'OK'
+    optional: true
