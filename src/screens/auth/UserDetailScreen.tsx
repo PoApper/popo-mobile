@@ -524,6 +524,18 @@ const UserDetailScreen = ({navigation}: UserDetailScreenProps) => {
           </View>
         </Modal>
 
+        {/* 앱 정보 · 만든 사람들 */}
+        <TouchableOpacity
+          style={[
+            styles.buttonContainer,
+            {backgroundColor: isDarkMode ? '#4F46E5' : '#6366F1'},
+          ]}
+          onPress={() => navigation.navigate('About')}>
+          <Text style={[styles.leaveButtonText, {color: '#FFFFFF'}]}>
+            {t('auth.myInfo.about')}
+          </Text>
+        </TouchableOpacity>
+
         <TouchableOpacity
           style={[
             styles.buttonContainer,
@@ -540,34 +552,9 @@ const UserDetailScreen = ({navigation}: UserDetailScreenProps) => {
           </Text>
         </TouchableOpacity>
 
-        <TouchableOpacity
-          style={[
-            styles.buttonContainer,
-            {backgroundColor: isDarkMode ? '#DC2626' : '#EF4444'},
-          ]}
-          onPress={() => navigation.navigate('Leave')}>
-          <Text style={[styles.leaveButtonText, {color: '#FFFFFF'}]}>
-            {t('auth.myInfo.leave')}
-          </Text>
-        </TouchableOpacity>
-
-        {/* 앱 정보 · 만든 사람들 */}
-        <TouchableOpacity
-          style={[
-            styles.buttonContainer,
-            {backgroundColor: isDarkMode ? '#4F46E5' : '#6366F1'},
-            // 개발자 페이지가 숨겨질 때 하단 여백 추가
-            isProduction ? {marginBottom: 48} : {},
-          ]}
-          onPress={() => navigation.navigate('About')}>
-          <Text style={[styles.leaveButtonText, {color: '#FFFFFF'}]}>
-            {t('auth.myInfo.about')}
-          </Text>
-        </TouchableOpacity>
-
         {/* 개발자 페이지 버튼 */}
         {!isProduction && (
-          <View style={{marginBottom: 48, marginTop: 16}}>
+          <View style={{marginTop: 16}}>
             <TouchableOpacity
               style={[styles.buttonContainer, {backgroundColor: '#4F46E5'}]}
               onPress={() => navigation.navigate('Developer')}>
@@ -580,10 +567,27 @@ const UserDetailScreen = ({navigation}: UserDetailScreenProps) => {
             </Text>
           </View>
         )}
+
+        {/* 드물게 쓰는 되돌릴 수 없는 동작이라 맨 아래에 눈에 덜 띄게 둔다. */}
+        <TouchableOpacity
+          style={styles.leaveLink}
+          accessibilityRole="button"
+          onPress={() => navigation.navigate('Leave')}>
+          <Text
+            style={[
+              styles.leaveLinkText,
+              {color: isDarkMode ? '#AAAAAA' : '#6B7280'},
+            ]}>
+            {t('auth.myInfo.leave')}
+          </Text>
+        </TouchableOpacity>
       </ScrollView>
     </SafeAreaView>
   );
 };
+
+// iOS HIG가 권장하는 최소 터치 영역
+const MIN_TOUCH_TARGET = 44;
 
 const styles = StyleSheet.create({
   container: {
@@ -713,6 +717,18 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
     fontSize: 16,
     fontWeight: 'bold',
+  },
+  leaveLink: {
+    alignSelf: 'center',
+    minHeight: MIN_TOUCH_TARGET,
+    justifyContent: 'center',
+    paddingHorizontal: 16,
+    marginTop: 8,
+    marginBottom: 48,
+  },
+  leaveLinkText: {
+    fontSize: 14,
+    textDecorationLine: 'underline',
   },
   sectionTitleRow: {
     flexDirection: 'row',
