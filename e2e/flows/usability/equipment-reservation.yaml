@@ -54,7 +54,7 @@ tags:
 - waitForAnimationToEnd:
     timeout: 5000
 # 공지의 담당자 전화번호가 목록 뒤로 비치면 캡처하지 않고 실패시킨다(레포가 public).
-# iOS는 화면 밖으로 밀려난 문구도 보이는 것으로 잡혀 항상 실패하므로 Android에서만 검사한다.
+# iOS는 화면 밖으로 밀려난 문구도 보이는 것으로 잡혀 오탐이 나므로(한국어에서 확인) Android에서만 검사한다.
 - runFlow:
     when:
       platform: Android
