@@ -42,7 +42,7 @@ const DropdownFilter: React.FC<DropdownFilterProps> = ({
     useState<LayoutRectangle | null>(null);
 
   // useRef를 사용해 TouchableOpacity의 ref를 설정, 타입을 View로 설정
-  const buttonRef = useRef<View | null>(null);
+  const buttonRef = useRef<React.ComponentRef<typeof View>>(null);
 
   const openDropdown = () => {
     const handle = findNodeHandle(buttonRef.current);

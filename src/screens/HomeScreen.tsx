@@ -48,7 +48,7 @@ const HomeScreen = ({navigation}: HomeScreenProps) => {
   const isDarkMode = useColorScheme() === 'dark';
   const [userName, setUserName] = useState<string>('');
   const backPressCount = useRef(0);
-  const scrollRef = useRef<ScrollView>(null);
+  const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
   useScrollToTop(scrollRef);
 
   const backgroundStyle = {

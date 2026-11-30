@@ -52,10 +52,10 @@ const DropdownMenu: React.FC<DropdownMenuProps> = ({
   const [visible, setVisible] = useState(false);
   const [dropdownPosition, setDropdownPosition] =
     useState<LayoutRectangle | null>(null);
-  const buttonRef = useRef<View>(null);
+  const buttonRef = useRef<React.ComponentRef<typeof View>>(null);
   const rotateAnim = useRef(new Animated.Value(0)).current;
   const [customMode, setCustomMode] = useState(false);
-  const inputRef = useRef<TextInput>(null);
+  const inputRef = useRef<React.ComponentRef<typeof TextInput>>(null);
 
   useEffect(() => {
     Animated.timing(rotateAnim, {
