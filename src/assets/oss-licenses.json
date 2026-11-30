@@ -34,7 +34,7 @@
   },
   {
     "name": "@babel/generator",
-    "version": "7.29.7",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -45,17 +45,6 @@
   },
   {
     "name": "@babel/helper-annotate-as-pure",
-    "version": "7.27.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/helper-compilation-targets",
     "version": "7.29.7",
     "licenses": [
       {
@@ -66,8 +55,19 @@
     "publisher": "The Babel Team"
   },
   {
+    "name": "@babel/helper-compilation-targets",
+    "version": "7.29.13",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "The Babel Team"
+  },
+  {
     "name": "@babel/helper-create-class-features-plugin",
-    "version": "7.26.9",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -78,7 +78,7 @@
   },
   {
     "name": "@babel/helper-create-regexp-features-plugin",
-    "version": "7.26.3",
+    "version": "7.29.14",
     "licenses": [
       {
         "id": "MIT",
@@ -111,7 +111,7 @@
   },
   {
     "name": "@babel/helper-member-expression-to-functions",
-    "version": "7.25.9",
+    "version": "7.29.14",
     "licenses": [
       {
         "id": "MIT",
@@ -133,7 +133,7 @@
   },
   {
     "name": "@babel/helper-module-transforms",
-    "version": "7.29.7",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -144,7 +144,7 @@
   },
   {
     "name": "@babel/helper-optimise-call-expression",
-    "version": "7.25.9",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -177,7 +177,7 @@
   },
   {
     "name": "@babel/helper-replace-supers",
-    "version": "7.26.5",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -188,7 +188,7 @@
   },
   {
     "name": "@babel/helper-skip-transparent-expression-wrappers",
-    "version": "7.25.9",
+    "version": "7.29.13",
     "licenses": [
       {
         "id": "MIT",
@@ -199,7 +199,7 @@
   },
   {
     "name": "@babel/helper-string-parser",
-    "version": "7.29.7",
+    "version": "7.29.15",
     "licenses": [
       {
         "id": "MIT",
@@ -254,62 +254,7 @@
   },
   {
     "name": "@babel/parser",
-    "version": "7.29.7",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-bugfix-firefox-class-in-computed-class-key",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-bugfix-safari-class-field-initializer-scope",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly",
-    "version": "7.25.9",
+    "version": "7.29.15",
     "licenses": [
       {
         "id": "MIT",
@@ -321,61 +266,6 @@
   {
     "name": "@babel/plugin-proposal-export-default-from",
     "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-proposal-private-property-in-object",
-    "version": "7.21.0-placeholder-for-preset-env.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-syntax-async-generators",
-    "version": "7.8.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@babel/plugin-syntax-bigint",
-    "version": "7.8.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@babel/plugin-syntax-class-properties",
-    "version": "7.12.13",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@babel/plugin-syntax-class-static-block",
-    "version": "7.14.5",
     "licenses": [
       {
         "id": "MIT",
@@ -418,52 +308,8 @@
     "publisher": "The Babel Team"
   },
   {
-    "name": "@babel/plugin-syntax-import-assertions",
-    "version": "7.26.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-syntax-import-attributes",
-    "version": "7.26.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-syntax-import-meta",
-    "version": "7.10.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@babel/plugin-syntax-json-strings",
-    "version": "7.8.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "@babel/plugin-syntax-jsx",
-    "version": "7.27.1",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -471,53 +317,9 @@
       }
     ],
     "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-syntax-logical-assignment-operators",
-    "version": "7.10.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
   },
   {
     "name": "@babel/plugin-syntax-nullish-coalescing-operator",
-    "version": "7.8.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@babel/plugin-syntax-numeric-separator",
-    "version": "7.10.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@babel/plugin-syntax-object-rest-spread",
-    "version": "7.8.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@babel/plugin-syntax-optional-catch-binding",
     "version": "7.8.3",
     "licenses": [
       {
@@ -539,41 +341,8 @@
     "publisher": null
   },
   {
-    "name": "@babel/plugin-syntax-private-property-in-object",
-    "version": "7.14.5",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-syntax-top-level-await",
-    "version": "7.14.5",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
     "name": "@babel/plugin-syntax-typescript",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-syntax-unicode-sets-regex",
-    "version": "7.18.6",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -584,7 +353,7 @@
   },
   {
     "name": "@babel/plugin-transform-arrow-functions",
-    "version": "7.25.9",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -616,17 +385,6 @@
     "publisher": "The Babel Team"
   },
   {
-    "name": "@babel/plugin-transform-block-scoped-functions",
-    "version": "7.26.5",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
     "name": "@babel/plugin-transform-block-scoping",
     "version": "7.25.9",
     "licenses": [
@@ -639,18 +397,7 @@
   },
   {
     "name": "@babel/plugin-transform-class-properties",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-class-static-block",
-    "version": "7.26.0",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -661,18 +408,7 @@
   },
   {
     "name": "@babel/plugin-transform-classes",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-computed-properties",
-    "version": "7.25.9",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -683,72 +419,6 @@
   },
   {
     "name": "@babel/plugin-transform-destructuring",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-dotall-regex",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-duplicate-keys",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-duplicate-named-capturing-groups-regex",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-dynamic-import",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-exponentiation-operator",
-    "version": "7.26.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-export-namespace-from",
     "version": "7.25.9",
     "licenses": [
       {
@@ -781,96 +451,8 @@
     "publisher": "The Babel Team"
   },
   {
-    "name": "@babel/plugin-transform-function-name",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-json-strings",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-literals",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-logical-assignment-operators",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-member-expression-literals",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-modules-amd",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
     "name": "@babel/plugin-transform-modules-commonjs",
-    "version": "7.26.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-modules-systemjs",
-    "version": "7.29.7",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-modules-umd",
-    "version": "7.25.9",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -891,52 +473,8 @@
     "publisher": "The Babel Team"
   },
   {
-    "name": "@babel/plugin-transform-new-target",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
     "name": "@babel/plugin-transform-nullish-coalescing-operator",
-    "version": "7.26.6",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-numeric-separator",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-object-rest-spread",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-object-super",
-    "version": "7.25.9",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -958,18 +496,7 @@
   },
   {
     "name": "@babel/plugin-transform-optional-chaining",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-parameters",
-    "version": "7.25.9",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -991,17 +518,6 @@
   },
   {
     "name": "@babel/plugin-transform-private-property-in-object",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-property-literals",
     "version": "7.25.9",
     "licenses": [
       {
@@ -1067,28 +583,6 @@
     "publisher": "The Babel Team"
   },
   {
-    "name": "@babel/plugin-transform-regexp-modifiers",
-    "version": "7.26.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-reserved-words",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
     "name": "@babel/plugin-transform-runtime",
     "version": "7.26.9",
     "licenses": [
@@ -1101,29 +595,7 @@
   },
   {
     "name": "@babel/plugin-transform-shorthand-properties",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-spread",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-sticky-regex",
-    "version": "7.25.9",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -1134,18 +606,7 @@
   },
   {
     "name": "@babel/plugin-transform-template-literals",
-    "version": "7.26.8",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-typeof-symbol",
-    "version": "7.26.7",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -1156,29 +617,7 @@
   },
   {
     "name": "@babel/plugin-transform-typescript",
-    "version": "7.26.8",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-unicode-escapes",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-unicode-property-regex",
-    "version": "7.25.9",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -1189,7 +628,7 @@
   },
   {
     "name": "@babel/plugin-transform-unicode-regex",
-    "version": "7.25.9",
+    "version": "7.29.7",
     "licenses": [
       {
         "id": "MIT",
@@ -1197,65 +636,10 @@
       }
     ],
     "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/plugin-transform-unicode-sets-regex",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/preset-env",
-    "version": "7.26.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/preset-flow",
-    "version": "7.25.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/preset-modules",
-    "version": "0.1.6-no-external-plugins",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
   },
   {
     "name": "@babel/preset-typescript",
-    "version": "7.26.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/register",
-    "version": "7.25.9",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -1288,18 +672,7 @@
   },
   {
     "name": "@babel/traverse",
-    "version": "7.29.7",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "The Babel Team"
-  },
-  {
-    "name": "@babel/traverse",
-    "version": "7.26.9",
+    "version": "7.29.16",
     "licenses": [
       {
         "id": "MIT",
@@ -1310,7 +683,7 @@
   },
   {
     "name": "@babel/types",
-    "version": "7.29.7",
+    "version": "7.29.15",
     "licenses": [
       {
         "id": "MIT",
@@ -1331,8 +704,19 @@
     "publisher": null
   },
   {
+    "name": "@firebase/ai",
+    "version": "2.14.0",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
     "name": "@firebase/analytics",
-    "version": "0.10.11",
+    "version": "0.10.23",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1343,7 +727,7 @@
   },
   {
     "name": "@firebase/analytics-compat",
-    "version": "0.2.17",
+    "version": "0.2.29",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1354,7 +738,7 @@
   },
   {
     "name": "@firebase/analytics-types",
-    "version": "0.8.3",
+    "version": "0.8.4",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1365,7 +749,7 @@
   },
   {
     "name": "@firebase/app",
-    "version": "0.11.1",
+    "version": "0.16.0",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1376,105 +760,6 @@
   },
   {
     "name": "@firebase/app-check",
-    "version": "0.8.11",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/app-check-compat",
-    "version": "0.3.18",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/app-check-interop-types",
-    "version": "0.3.3",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/app-check-types",
-    "version": "0.5.3",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/app-compat",
-    "version": "0.2.50",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/app-types",
-    "version": "0.9.3",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/auth",
-    "version": "1.9.0",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/auth-compat",
-    "version": "0.5.18",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/auth-interop-types",
-    "version": "0.2.4",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/auth-types",
     "version": "0.13.0",
     "licenses": [
       {
@@ -1485,8 +770,107 @@
     "publisher": "Firebase"
   },
   {
+    "name": "@firebase/app-check-compat",
+    "version": "0.4.6",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/app-check-interop-types",
+    "version": "0.3.4",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/app-check-types",
+    "version": "0.5.4",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/app-compat",
+    "version": "0.5.16",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/app-types",
+    "version": "0.9.5",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/auth",
+    "version": "1.13.4",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/auth-compat",
+    "version": "0.6.9",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/auth-interop-types",
+    "version": "0.2.5",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/auth-types",
+    "version": "0.13.1",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
     "name": "@firebase/component",
-    "version": "0.6.12",
+    "version": "0.7.4",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1497,7 +881,7 @@
   },
   {
     "name": "@firebase/data-connect",
-    "version": "0.3.0",
+    "version": "0.7.3",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1508,7 +892,7 @@
   },
   {
     "name": "@firebase/database",
-    "version": "1.0.12",
+    "version": "1.1.4",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1519,7 +903,7 @@
   },
   {
     "name": "@firebase/database-compat",
-    "version": "2.0.3",
+    "version": "2.1.6",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1530,7 +914,7 @@
   },
   {
     "name": "@firebase/database-types",
-    "version": "1.0.8",
+    "version": "1.0.21",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1541,7 +925,7 @@
   },
   {
     "name": "@firebase/firestore",
-    "version": "4.7.8",
+    "version": "4.17.0",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1552,7 +936,7 @@
   },
   {
     "name": "@firebase/firestore-compat",
-    "version": "0.3.43",
+    "version": "0.4.12",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1563,7 +947,7 @@
   },
   {
     "name": "@firebase/firestore-types",
-    "version": "3.0.3",
+    "version": "3.0.4",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1574,182 +958,6 @@
   },
   {
     "name": "@firebase/functions",
-    "version": "0.12.2",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/functions-compat",
-    "version": "0.3.19",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/functions-types",
-    "version": "0.6.3",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/installations",
-    "version": "0.6.12",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/installations-compat",
-    "version": "0.2.12",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/installations-types",
-    "version": "0.5.3",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/logger",
-    "version": "0.4.4",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/messaging",
-    "version": "0.12.16",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/messaging-compat",
-    "version": "0.2.16",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/messaging-interop-types",
-    "version": "0.2.3",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/performance",
-    "version": "0.7.0",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/performance-compat",
-    "version": "0.2.13",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/performance-types",
-    "version": "0.2.3",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/remote-config",
-    "version": "0.5.0",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/remote-config-compat",
-    "version": "0.2.12",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/remote-config-types",
-    "version": "0.4.0",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/storage",
     "version": "0.13.6",
     "licenses": [
       {
@@ -1760,8 +968,184 @@
     "publisher": "Firebase"
   },
   {
+    "name": "@firebase/functions-compat",
+    "version": "0.4.6",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/functions-types",
+    "version": "0.6.4",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/installations",
+    "version": "0.6.23",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/installations-compat",
+    "version": "0.2.23",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/installations-types",
+    "version": "0.5.4",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/logger",
+    "version": "0.5.1",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/messaging",
+    "version": "0.13.1",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/messaging-compat",
+    "version": "0.2.28",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/messaging-interop-types",
+    "version": "0.2.5",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/performance",
+    "version": "0.7.13",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/performance-compat",
+    "version": "0.2.26",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/performance-types",
+    "version": "0.2.4",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/remote-config",
+    "version": "0.9.1",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/remote-config-compat",
+    "version": "0.2.28",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/remote-config-types",
+    "version": "0.5.1",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
+    "name": "@firebase/storage",
+    "version": "0.14.4",
+    "licenses": [
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": "Firebase"
+  },
+  {
     "name": "@firebase/storage-compat",
-    "version": "0.3.16",
+    "version": "0.4.4",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1772,7 +1156,7 @@
   },
   {
     "name": "@firebase/storage-types",
-    "version": "0.8.3",
+    "version": "0.8.4",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1783,18 +1167,7 @@
   },
   {
     "name": "@firebase/util",
-    "version": "1.10.3",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Firebase"
-  },
-  {
-    "name": "@firebase/vertexai",
-    "version": "1.0.4",
+    "version": "1.15.2",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1805,7 +1178,7 @@
   },
   {
     "name": "@firebase/webchannel-wrapper",
-    "version": "1.0.3",
+    "version": "1.0.6",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -1870,61 +1243,6 @@
     "publisher": "Isaac Z. Schlueter"
   },
   {
-    "name": "@istanbuljs/load-nyc-config",
-    "version": "1.1.0",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@istanbuljs/schema",
-    "version": "0.1.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Corey Farrell"
-  },
-  {
-    "name": "@jest/create-cache-key-function",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@jest/environment",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@jest/fake-timers",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "@jest/schemas",
     "version": "29.6.3",
     "licenses": [
@@ -1936,30 +1254,8 @@
     "publisher": null
   },
   {
-    "name": "@jest/transform",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "@jest/types",
     "version": "29.6.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@jest/types",
-    "version": "26.6.2",
     "licenses": [
       {
         "id": "MIT",
@@ -2003,7 +1299,7 @@
   },
   {
     "name": "@jridgewell/source-map",
-    "version": "0.3.6",
+    "version": "0.3.11",
     "licenses": [
       {
         "id": "MIT",
@@ -2033,6 +1329,17 @@
       }
     ],
     "publisher": "Justin Ridgewell"
+  },
+  {
+    "name": "@nodable/entities",
+    "version": "3.1.0",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Amit Gupta"
   },
   {
     "name": "@nodelib/fs.scandir",
@@ -2179,7 +1486,7 @@
   },
   {
     "name": "@react-native-community/cli",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2190,7 +1497,7 @@
   },
   {
     "name": "@react-native-community/cli-clean",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2201,7 +1508,7 @@
   },
   {
     "name": "@react-native-community/cli-config",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2212,7 +1519,7 @@
   },
   {
     "name": "@react-native-community/cli-config-android",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2223,7 +1530,7 @@
   },
   {
     "name": "@react-native-community/cli-config-apple",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2234,7 +1541,7 @@
   },
   {
     "name": "@react-native-community/cli-doctor",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2245,7 +1552,7 @@
   },
   {
     "name": "@react-native-community/cli-platform-android",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2256,7 +1563,7 @@
   },
   {
     "name": "@react-native-community/cli-platform-apple",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2267,7 +1574,7 @@
   },
   {
     "name": "@react-native-community/cli-platform-ios",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2278,7 +1585,7 @@
   },
   {
     "name": "@react-native-community/cli-server-api",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2289,7 +1596,7 @@
   },
   {
     "name": "@react-native-community/cli-tools",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2300,7 +1607,7 @@
   },
   {
     "name": "@react-native-community/cli-types",
-    "version": "17.0.1",
+    "version": "20.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2311,7 +1618,7 @@
   },
   {
     "name": "@react-native-community/datetimepicker",
-    "version": "8.3.0",
+    "version": "9.3.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2333,7 +1640,7 @@
   },
   {
     "name": "@react-native-firebase/app",
-    "version": "22.2.1",
+    "version": "26.4.2",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -2344,7 +1651,7 @@
   },
   {
     "name": "@react-native-firebase/messaging",
-    "version": "22.2.1",
+    "version": "26.4.2",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -2354,8 +1661,8 @@
     "publisher": "Invertase"
   },
   {
-    "name": "@react-native/assets-registry",
-    "version": "0.78.3",
+    "name": "@react-native/asset-utils",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2366,7 +1673,7 @@
   },
   {
     "name": "@react-native/babel-plugin-codegen",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2377,7 +1684,7 @@
   },
   {
     "name": "@react-native/babel-preset",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2388,7 +1695,7 @@
   },
   {
     "name": "@react-native/codegen",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2399,7 +1706,7 @@
   },
   {
     "name": "@react-native/community-cli-plugin",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2410,7 +1717,7 @@
   },
   {
     "name": "@react-native/debugger-frontend",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "BSD-3-Clause",
@@ -2420,8 +1727,19 @@
     "publisher": null
   },
   {
+    "name": "@react-native/debugger-shell",
+    "version": "0.88.1",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": null
+  },
+  {
     "name": "@react-native/dev-middleware",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2432,7 +1750,7 @@
   },
   {
     "name": "@react-native/gradle-plugin",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2443,7 +1761,7 @@
   },
   {
     "name": "@react-native/js-polyfills",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2454,7 +1772,18 @@
   },
   {
     "name": "@react-native/metro-babel-transformer",
-    "version": "0.78.3",
+    "version": "0.88.1",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": null
+  },
+  {
+    "name": "@react-native/metro-config",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2465,7 +1794,7 @@
   },
   {
     "name": "@react-native/normalize-colors",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2476,7 +1805,7 @@
   },
   {
     "name": "@react-native/virtualized-lists",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2596,85 +1925,8 @@
     "publisher": "sinclairzx81"
   },
   {
-    "name": "@sinonjs/commons",
-    "version": "3.0.1",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@sinonjs/fake-timers",
-    "version": "10.3.0",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      }
-    ],
-    "publisher": "Christian Johansen"
-  },
-  {
     "name": "@socket.io/component-emitter",
     "version": "3.1.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@types/babel__core",
-    "version": "7.20.5",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@types/babel__generator",
-    "version": "7.6.8",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@types/babel__template",
-    "version": "7.4.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@types/babel__traverse",
-    "version": "7.20.6",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@types/graceful-fs",
-    "version": "4.1.9",
     "licenses": [
       {
         "id": "MIT",
@@ -2739,19 +1991,8 @@
     "publisher": null
   },
   {
-    "name": "@types/node-forge",
-    "version": "1.3.14",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "@types/react",
-    "version": "19.0.10",
+    "version": "19.3.3",
     "licenses": [
       {
         "id": "MIT",
@@ -2761,8 +2002,8 @@
     "publisher": null
   },
   {
-    "name": "@types/stack-utils",
-    "version": "2.0.3",
+    "name": "@types/react-test-renderer",
+    "version": "19.3.1",
     "licenses": [
       {
         "id": "MIT",
@@ -2774,17 +2015,6 @@
   {
     "name": "@types/yargs",
     "version": "17.0.33",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "@types/yargs",
-    "version": "15.0.20",
     "licenses": [
       {
         "id": "MIT",
@@ -2806,7 +2036,7 @@
   },
   {
     "name": "@vscode/sudo-prompt",
-    "version": "9.3.1",
+    "version": "9.3.2",
     "licenses": [
       {
         "id": "MIT",
@@ -2816,15 +2046,15 @@
     "publisher": "Joran Dirk Greef"
   },
   {
-    "name": "abort-controller",
-    "version": "3.0.0",
+    "name": "accepts",
+    "version": "2.0.0",
     "licenses": [
       {
         "id": "MIT",
         "url": "https://spdx.org/licenses/MIT.html"
       }
     ],
-    "publisher": "Toru Nagashima"
+    "publisher": null
   },
   {
     "name": "accepts",
@@ -2839,7 +2069,7 @@
   },
   {
     "name": "acorn",
-    "version": "8.14.0",
+    "version": "8.19.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2851,6 +2081,17 @@
   {
     "name": "agent-base",
     "version": "6.0.2",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Nathan Rajlich"
+  },
+  {
+    "name": "agent-base",
+    "version": "7.1.4",
     "licenses": [
       {
         "id": "MIT",
@@ -2905,7 +2146,7 @@
   },
   {
     "name": "ansi-styles",
-    "version": "4.3.0",
+    "version": "5.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2916,7 +2157,7 @@
   },
   {
     "name": "ansi-styles",
-    "version": "5.2.0",
+    "version": "4.3.0",
     "licenses": [
       {
         "id": "MIT",
@@ -2937,30 +2178,19 @@
     "publisher": "Sindre Sorhus"
   },
   {
-    "name": "anymatch",
-    "version": "3.1.3",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Elan Shanker"
-  },
-  {
-    "name": "appdirsjs",
-    "version": "1.2.7",
+    "name": "anynum",
+    "version": "1.0.1",
     "licenses": [
       {
         "id": "MIT",
         "url": "https://spdx.org/licenses/MIT.html"
       }
     ],
-    "publisher": null
+    "publisher": "Amit Gupta"
   },
   {
-    "name": "argparse",
-    "version": "1.0.10",
+    "name": "appdirsjs",
+    "version": "1.2.8",
     "licenses": [
       {
         "id": "MIT",
@@ -2990,17 +2220,6 @@
       }
     ],
     "publisher": null
-  },
-  {
-    "name": "ast-types",
-    "version": "0.16.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Ben Newman"
   },
   {
     "name": "astral-regex",
@@ -3047,52 +2266,8 @@
     "publisher": "Matt Zabriskie"
   },
   {
-    "name": "babel-jest",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "babel-plugin-istanbul",
-    "version": "6.1.1",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      }
-    ],
-    "publisher": "Thai Pangsakulyanont @dtinth"
-  },
-  {
-    "name": "babel-plugin-jest-hoist",
-    "version": "29.6.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "babel-plugin-polyfill-corejs2",
     "version": "0.4.12",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "babel-plugin-polyfill-corejs3",
-    "version": "0.11.1",
     "licenses": [
       {
         "id": "MIT",
@@ -3124,17 +2299,6 @@
     "publisher": null
   },
   {
-    "name": "babel-plugin-syntax-hermes-parser",
-    "version": "0.25.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "babel-plugin-transform-flow-enums",
     "version": "0.0.2",
     "licenses": [
@@ -3144,39 +2308,6 @@
       }
     ],
     "publisher": null
-  },
-  {
-    "name": "babel-preset-current-node-syntax",
-    "version": "1.1.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Nicolò Ribaudo"
-  },
-  {
-    "name": "babel-preset-jest",
-    "version": "29.6.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "balanced-match",
-    "version": "1.0.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Julian Gruber"
   },
   {
     "name": "base64-js",
@@ -3213,7 +2344,7 @@
   },
   {
     "name": "body-parser",
-    "version": "1.20.9",
+    "version": "2.4.0",
     "licenses": [
       {
         "id": "MIT",
@@ -3232,17 +2363,6 @@
       }
     ],
     "publisher": "Felix Boehm"
-  },
-  {
-    "name": "brace-expansion",
-    "version": "1.1.22",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Julian Gruber"
   },
   {
     "name": "braces",
@@ -3323,7 +2443,7 @@
   },
   {
     "name": "call-bound",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "licenses": [
       {
         "id": "MIT",
@@ -3333,41 +2453,8 @@
     "publisher": "Jordan Harband"
   },
   {
-    "name": "caller-callsite",
-    "version": "2.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "caller-path",
-    "version": "2.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
     "name": "callsites",
     "version": "3.1.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "callsites",
-    "version": "2.0.0",
     "licenses": [
       {
         "id": "MIT",
@@ -3419,39 +2506,6 @@
       }
     ],
     "publisher": null
-  },
-  {
-    "name": "chrome-launcher",
-    "version": "0.15.2",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "The Chromium Authors"
-  },
-  {
-    "name": "chromium-edge-launcher",
-    "version": "0.2.0",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Cezar Augusto"
-  },
-  {
-    "name": "ci-info",
-    "version": "2.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Thomas Watson Steen"
   },
   {
     "name": "ci-info",
@@ -3529,17 +2583,6 @@
       }
     ],
     "publisher": "Paul Vorbach"
-  },
-  {
-    "name": "clone-deep",
-    "version": "4.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jon Schlinkert"
   },
   {
     "name": "color",
@@ -3674,17 +2717,6 @@
     "publisher": "TJ Holowaychuk"
   },
   {
-    "name": "commondir",
-    "version": "1.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "James Halliday"
-  },
-  {
     "name": "compressible",
     "version": "2.0.18",
     "licenses": [
@@ -3707,17 +2739,6 @@
     "publisher": null
   },
   {
-    "name": "concat-map",
-    "version": "0.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "James Halliday"
-  },
-  {
     "name": "connect",
     "version": "3.7.0",
     "licenses": [
@@ -3730,7 +2751,7 @@
   },
   {
     "name": "content-type",
-    "version": "1.0.5",
+    "version": "2.1.0",
     "licenses": [
       {
         "id": "MIT",
@@ -3763,18 +2784,7 @@
   },
   {
     "name": "cosmiconfig",
-    "version": "5.2.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "David Clark"
-  },
-  {
-    "name": "cosmiconfig",
-    "version": "9.0.0",
+    "version": "9.0.2",
     "licenses": [
       {
         "id": "MIT",
@@ -3829,7 +2839,7 @@
   },
   {
     "name": "csstype",
-    "version": "3.1.3",
+    "version": "3.2.4",
     "licenses": [
       {
         "id": "MIT",
@@ -3903,6 +2913,17 @@
       }
     ],
     "publisher": "Elijah Insua"
+  },
+  {
+    "name": "define-lazy-prop",
+    "version": "2.0.0",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Sindre Sorhus"
   },
   {
     "name": "delayed-stream",
@@ -4027,7 +3048,7 @@
   },
   {
     "name": "encodeurl",
-    "version": "2.0.0",
+    "version": "2.0.3",
     "licenses": [
       {
         "id": "MIT",
@@ -4038,7 +3059,7 @@
   },
   {
     "name": "encodeurl",
-    "version": "1.0.2",
+    "version": "1.0.4",
     "licenses": [
       {
         "id": "MIT",
@@ -4093,7 +3114,7 @@
   },
   {
     "name": "envinfo",
-    "version": "7.20.0",
+    "version": "7.21.0",
     "licenses": [
       {
         "id": "MIT",
@@ -4126,7 +3147,7 @@
   },
   {
     "name": "errorhandler",
-    "version": "1.5.1",
+    "version": "1.5.2",
     "licenses": [
       {
         "id": "MIT",
@@ -4159,7 +3180,7 @@
   },
   {
     "name": "es-object-atoms",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "licenses": [
       {
         "id": "MIT",
@@ -4213,39 +3234,6 @@
     "publisher": "Sindre Sorhus"
   },
   {
-    "name": "escape-string-regexp",
-    "version": "2.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "esprima",
-    "version": "4.0.1",
-    "licenses": [
-      {
-        "id": "BSD-2-Clause",
-        "url": "https://spdx.org/licenses/BSD-2-Clause.html"
-      }
-    ],
-    "publisher": "Ariya Hidayat"
-  },
-  {
-    "name": "esutils",
-    "version": "2.0.3",
-    "licenses": [
-      {
-        "id": "BSD-2-Clause",
-        "url": "https://spdx.org/licenses/BSD-2-Clause.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "etag",
     "version": "1.8.1",
     "licenses": [
@@ -4255,17 +3243,6 @@
       }
     ],
     "publisher": null
-  },
-  {
-    "name": "event-target-shim",
-    "version": "5.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Toru Nagashima"
   },
   {
     "name": "execa",
@@ -4280,7 +3257,7 @@
   },
   {
     "name": "exponential-backoff",
-    "version": "3.1.2",
+    "version": "3.1.3",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -4312,19 +3289,19 @@
     "publisher": "Denis Malinochkin"
   },
   {
-    "name": "fast-json-stable-stringify",
-    "version": "2.1.0",
+    "name": "fast-xml-builder",
+    "version": "1.3.2",
     "licenses": [
       {
         "id": "MIT",
         "url": "https://spdx.org/licenses/MIT.html"
       }
     ],
-    "publisher": "James Halliday"
+    "publisher": "Amit Gupta"
   },
   {
     "name": "fast-xml-parser",
-    "version": "4.5.7",
+    "version": "5.12.1",
     "licenses": [
       {
         "id": "MIT",
@@ -4356,6 +3333,21 @@
     "publisher": "James Coglan"
   },
   {
+    "name": "fb-dotslash",
+    "version": "0.5.8",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      },
+      {
+        "id": "Apache-2.0",
+        "url": "https://spdx.org/licenses/Apache-2.0.html"
+      }
+    ],
+    "publisher": null
+  },
+  {
     "name": "fb-watchman",
     "version": "2.0.2",
     "licenses": [
@@ -4365,6 +3357,17 @@
       }
     ],
     "publisher": "Wez Furlong"
+  },
+  {
+    "name": "fdir",
+    "version": "6.5.0",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "thecodrr"
   },
   {
     "name": "fill-range",
@@ -4389,17 +3392,6 @@
     "publisher": "Douglas Christopher Wilson"
   },
   {
-    "name": "find-cache-dir",
-    "version": "2.1.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "find-up",
     "version": "5.0.0",
     "licenses": [
@@ -4422,19 +3414,8 @@
     "publisher": "Sindre Sorhus"
   },
   {
-    "name": "find-up",
-    "version": "3.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
     "name": "firebase",
-    "version": "11.3.1",
+    "version": "12.17.1",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -4455,8 +3436,41 @@
     "publisher": null
   },
   {
+    "name": "flow-estree",
+    "version": "0.327.0",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Flow Team"
+  },
+  {
+    "name": "flow-estree",
+    "version": "0.336.0",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Flow Team"
+  },
+  {
     "name": "flow-parser",
-    "version": "0.261.2",
+    "version": "0.327.0",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Flow Team"
+  },
+  {
+    "name": "flow-parser",
+    "version": "0.336.0",
     "licenses": [
       {
         "id": "MIT",
@@ -4510,28 +3524,6 @@
     "publisher": "JP Richardson"
   },
   {
-    "name": "fs.realpath",
-    "version": "1.0.0",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Isaac Z. Schlueter"
-  },
-  {
-    "name": "fsevents",
-    "version": "2.3.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "function-bind",
     "version": "1.1.2",
     "licenses": [
@@ -4576,17 +3568,6 @@
     "publisher": "Jordan Harband"
   },
   {
-    "name": "get-package-type",
-    "version": "0.1.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Corey Farrell"
-  },
-  {
     "name": "get-proto",
     "version": "1.0.1",
     "licenses": [
@@ -4609,17 +3590,6 @@
     "publisher": "Sindre Sorhus"
   },
   {
-    "name": "glob",
-    "version": "7.2.3",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Isaac Z. Schlueter"
-  },
-  {
     "name": "glob-parent",
     "version": "5.1.2",
     "licenses": [
@@ -4629,17 +3599,6 @@
       }
     ],
     "publisher": "Gulp Team"
-  },
-  {
-    "name": "globals",
-    "version": "11.12.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
   },
   {
     "name": "gopd",
@@ -4708,19 +3667,8 @@
     "publisher": "Jordan Harband"
   },
   {
-    "name": "hermes-estree",
-    "version": "0.25.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "hermes-parser",
-    "version": "0.25.1",
+    "name": "hermes-compiler",
+    "version": "260318099.0.5",
     "licenses": [
       {
         "id": "MIT",
@@ -4763,17 +3711,6 @@
     "publisher": "Jonathan Ong"
   },
   {
-    "name": "http-errors",
-    "version": "2.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jonathan Ong"
-  },
-  {
     "name": "http-parser-js",
     "version": "0.5.10",
     "licenses": [
@@ -4787,6 +3724,17 @@
   {
     "name": "https-proxy-agent",
     "version": "5.0.1",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Nathan Rajlich"
+  },
+  {
+    "name": "https-proxy-agent",
+    "version": "7.0.6",
     "licenses": [
       {
         "id": "MIT",
@@ -4819,7 +3767,7 @@
   },
   {
     "name": "iconv-lite",
-    "version": "0.4.24",
+    "version": "0.7.3",
     "licenses": [
       {
         "id": "MIT",
@@ -4851,28 +3799,6 @@
     "publisher": "Feross Aboukhadijeh"
   },
   {
-    "name": "image-size",
-    "version": "1.2.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "netroy"
-  },
-  {
-    "name": "import-fresh",
-    "version": "2.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
     "name": "import-fresh",
     "version": "3.3.1",
     "licenses": [
@@ -4882,28 +3808,6 @@
       }
     ],
     "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "imurmurhash",
-    "version": "0.1.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jens Taylor"
-  },
-  {
-    "name": "inflight",
-    "version": "1.0.6",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Isaac Z. Schlueter"
   },
   {
     "name": "inherits",
@@ -4951,7 +3855,7 @@
   },
   {
     "name": "is-core-module",
-    "version": "2.16.1",
+    "version": "2.18.0",
     "licenses": [
       {
         "id": "MIT",
@@ -4959,17 +3863,6 @@
       }
     ],
     "publisher": "Jordan Harband"
-  },
-  {
-    "name": "is-directory",
-    "version": "0.3.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jon Schlinkert"
   },
   {
     "name": "is-docker",
@@ -5049,17 +3942,6 @@
     "publisher": "Jon Schlinkert"
   },
   {
-    "name": "is-plain-object",
-    "version": "2.0.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jon Schlinkert"
-  },
-  {
     "name": "is-stream",
     "version": "2.0.1",
     "licenses": [
@@ -5080,6 +3962,17 @@
       }
     ],
     "publisher": "Sindre Sorhus"
+  },
+  {
+    "name": "is-unsafe",
+    "version": "2.0.3",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Amit Gupta"
   },
   {
     "name": "is-wsl",
@@ -5115,95 +4008,7 @@
     "publisher": "Isaac Z. Schlueter"
   },
   {
-    "name": "isobject",
-    "version": "3.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jon Schlinkert"
-  },
-  {
-    "name": "istanbul-lib-coverage",
-    "version": "3.2.2",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      }
-    ],
-    "publisher": "Krishnan Anantheswaran"
-  },
-  {
-    "name": "istanbul-lib-instrument",
-    "version": "5.2.1",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      }
-    ],
-    "publisher": "Krishnan Anantheswaran"
-  },
-  {
-    "name": "jest-environment-node",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "jest-get-type",
-    "version": "29.6.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "jest-haste-map",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "jest-message-util",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "jest-mock",
-    "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "jest-regex-util",
     "version": "29.6.3",
     "licenses": [
       {
@@ -5270,17 +4075,6 @@
   },
   {
     "name": "js-yaml",
-    "version": "3.15.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Vladimir Zapparov"
-  },
-  {
-    "name": "js-yaml",
     "version": "4.3.2",
     "licenses": [
       {
@@ -5302,17 +4096,6 @@
     "publisher": "Rob Hogan"
   },
   {
-    "name": "jscodeshift",
-    "version": "17.1.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Felix Kling"
-  },
-  {
     "name": "jsesc",
     "version": "3.1.0",
     "licenses": [
@@ -5322,28 +4105,6 @@
       }
     ],
     "publisher": "Mathias Bynens"
-  },
-  {
-    "name": "jsesc",
-    "version": "3.0.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Mathias Bynens"
-  },
-  {
-    "name": "json-parse-better-errors",
-    "version": "1.0.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Kat Marchán"
   },
   {
     "name": "json-parse-even-better-errors",
@@ -5379,17 +4140,6 @@
     "publisher": "JP Richardson"
   },
   {
-    "name": "kind-of",
-    "version": "6.0.3",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jon Schlinkert"
-  },
-  {
     "name": "kleur",
     "version": "3.0.3",
     "licenses": [
@@ -5423,17 +4173,6 @@
     "publisher": "Sindre Sorhus"
   },
   {
-    "name": "lighthouse-logger",
-    "version": "1.4.2",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "lines-and-columns",
     "version": "1.2.4",
     "licenses": [
@@ -5458,17 +4197,6 @@
   {
     "name": "locate-path",
     "version": "5.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "locate-path",
-    "version": "3.0.0",
     "licenses": [
       {
         "id": "MIT",
@@ -5577,39 +4305,6 @@
     "publisher": "Isaac Z. Schlueter"
   },
   {
-    "name": "make-dir",
-    "version": "2.1.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "makeerror",
-    "version": "1.0.12",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      }
-    ],
-    "publisher": "Naitik Shah"
-  },
-  {
-    "name": "marky",
-    "version": "1.3.0",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Nolan Lawson"
-  },
-  {
     "name": "math-intrinsics",
     "version": "1.1.0",
     "licenses": [
@@ -5633,7 +4328,7 @@
   },
   {
     "name": "media-typer",
-    "version": "0.3.0",
+    "version": "1.1.1",
     "licenses": [
       {
         "id": "MIT",
@@ -5677,7 +4372,7 @@
   },
   {
     "name": "metro",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5688,7 +4383,7 @@
   },
   {
     "name": "metro-babel-transformer",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5699,7 +4394,7 @@
   },
   {
     "name": "metro-cache",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5710,7 +4405,7 @@
   },
   {
     "name": "metro-cache-key",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5721,7 +4416,7 @@
   },
   {
     "name": "metro-config",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5732,7 +4427,7 @@
   },
   {
     "name": "metro-core",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5743,7 +4438,7 @@
   },
   {
     "name": "metro-file-map",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5754,7 +4449,7 @@
   },
   {
     "name": "metro-minify-terser",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5765,7 +4460,7 @@
   },
   {
     "name": "metro-resolver",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5776,7 +4471,7 @@
   },
   {
     "name": "metro-runtime",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5787,7 +4482,7 @@
   },
   {
     "name": "metro-source-map",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5798,7 +4493,7 @@
   },
   {
     "name": "metro-symbolicate",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5809,7 +4504,7 @@
   },
   {
     "name": "metro-transform-plugins",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5820,7 +4515,7 @@
   },
   {
     "name": "metro-transform-worker",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -5896,6 +4591,17 @@
     "publisher": null
   },
   {
+    "name": "mime-types",
+    "version": "3.0.2",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": null
+  },
+  {
     "name": "mimic-fn",
     "version": "2.1.0",
     "licenses": [
@@ -5905,28 +4611,6 @@
       }
     ],
     "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "minimatch",
-    "version": "3.1.5",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Isaac Z. Schlueter"
-  },
-  {
-    "name": "mkdirp",
-    "version": "1.0.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
   },
   {
     "name": "moment",
@@ -5974,7 +4658,7 @@
   },
   {
     "name": "negotiator",
-    "version": "0.6.3",
+    "version": "1.1.0",
     "licenses": [
       {
         "id": "MIT",
@@ -5995,8 +4679,8 @@
     "publisher": null
   },
   {
-    "name": "neo-async",
-    "version": "2.6.2",
+    "name": "negotiator",
+    "version": "0.6.3",
     "licenses": [
       {
         "id": "MIT",
@@ -6015,21 +4699,6 @@
       }
     ],
     "publisher": "Adam Baldwin"
-  },
-  {
-    "name": "node-forge",
-    "version": "1.4.3",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      },
-      {
-        "id": "GPL-2.0",
-        "url": "https://spdx.org/licenses/GPL-2.0.html"
-      }
-    ],
-    "publisher": "Digital Bazaar, Inc."
   },
   {
     "name": "node-int64",
@@ -6055,7 +4724,7 @@
   },
   {
     "name": "node-stream-zip",
-    "version": "1.15.0",
+    "version": "1.17.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6063,17 +4732,6 @@
       }
     ],
     "publisher": "Antelle"
-  },
-  {
-    "name": "normalize-path",
-    "version": "3.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jon Schlinkert"
   },
   {
     "name": "npm-run-path",
@@ -6110,7 +4768,7 @@
   },
   {
     "name": "ob1",
-    "version": "0.81.5",
+    "version": "0.87.3",
     "licenses": [
       {
         "id": "MIT",
@@ -6132,7 +4790,7 @@
   },
   {
     "name": "object-inspect",
-    "version": "1.13.4",
+    "version": "1.14.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6143,7 +4801,7 @@
   },
   {
     "name": "on-finished",
-    "version": "2.4.1",
+    "version": "2.3.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6154,7 +4812,7 @@
   },
   {
     "name": "on-finished",
-    "version": "2.3.0",
+    "version": "2.4.2",
     "licenses": [
       {
         "id": "MIT",
@@ -6175,17 +4833,6 @@
     "publisher": "Douglas Christopher Wilson"
   },
   {
-    "name": "once",
-    "version": "1.4.0",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Isaac Z. Schlueter"
-  },
-  {
     "name": "onetime",
     "version": "5.1.2",
     "licenses": [
@@ -6198,7 +4845,7 @@
   },
   {
     "name": "open",
-    "version": "7.4.2",
+    "version": "8.4.2",
     "licenses": [
       {
         "id": "MIT",
@@ -6274,17 +4921,6 @@
     "publisher": "Sindre Sorhus"
   },
   {
-    "name": "p-locate",
-    "version": "3.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
     "name": "p-try",
     "version": "2.2.0",
     "licenses": [
@@ -6298,17 +4934,6 @@
   {
     "name": "parent-module",
     "version": "1.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "parse-json",
-    "version": "4.0.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6351,26 +4976,15 @@
     "publisher": "Sindre Sorhus"
   },
   {
-    "name": "path-exists",
-    "version": "3.0.0",
+    "name": "path-expression-matcher",
+    "version": "1.6.2",
     "licenses": [
       {
         "id": "MIT",
         "url": "https://spdx.org/licenses/MIT.html"
       }
     ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "path-is-absolute",
-    "version": "1.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
+    "publisher": "Amit Gupta"
   },
   {
     "name": "path-key",
@@ -6407,6 +5021,17 @@
   },
   {
     "name": "picomatch",
+    "version": "4.0.7",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Jon Schlinkert"
+  },
+  {
+    "name": "picomatch",
     "version": "2.3.2",
     "licenses": [
       {
@@ -6417,52 +5042,8 @@
     "publisher": "Jon Schlinkert"
   },
   {
-    "name": "pify",
-    "version": "4.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "pirates",
-    "version": "4.0.6",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Ari Porad"
-  },
-  {
-    "name": "pkg-dir",
-    "version": "3.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
     "name": "pretty-format",
     "version": "29.7.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "James Kyle"
-  },
-  {
-    "name": "pretty-format",
-    "version": "26.6.2",
     "licenses": [
       {
         "id": "MIT",
@@ -6528,7 +5109,7 @@
   },
   {
     "name": "qs",
-    "version": "6.16.2",
+    "version": "6.17.1",
     "licenses": [
       {
         "id": "BSD-3-Clause",
@@ -6536,17 +5117,6 @@
       }
     ],
     "publisher": null
-  },
-  {
-    "name": "queue",
-    "version": "6.0.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jesse Tane"
   },
   {
     "name": "queue-microtask",
@@ -6572,7 +5142,7 @@
   },
   {
     "name": "raw-body",
-    "version": "2.5.3",
+    "version": "3.0.2",
     "licenses": [
       {
         "id": "MIT",
@@ -6582,8 +5152,19 @@
     "publisher": "Jonathan Ong"
   },
   {
+    "name": "re2js",
+    "version": "2.10.0",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Oleksii Vasyliev"
+  },
+  {
     "name": "react",
-    "version": "19.0.0",
+    "version": "19.3.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6594,7 +5175,7 @@
   },
   {
     "name": "react-devtools-core",
-    "version": "6.1.2",
+    "version": "6.1.5",
     "licenses": [
       {
         "id": "MIT",
@@ -6659,19 +5240,8 @@
     "publisher": null
   },
   {
-    "name": "react-is",
-    "version": "17.0.2",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
     "name": "react-native",
-    "version": "0.78.3",
+    "version": "0.88.1",
     "licenses": [
       {
         "id": "MIT",
@@ -6726,7 +5296,7 @@
   },
   {
     "name": "react-native-gesture-handler",
-    "version": "2.30.1",
+    "version": "2.33.1",
     "licenses": [
       {
         "id": "MIT",
@@ -6737,7 +5307,7 @@
   },
   {
     "name": "react-native-is-edge-to-edge",
-    "version": "1.2.1",
+    "version": "1.3.1",
     "licenses": [
       {
         "id": "MIT",
@@ -6748,7 +5318,7 @@
   },
   {
     "name": "react-native-keyboard-controller",
-    "version": "1.18.6",
+    "version": "1.24.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6770,7 +5340,7 @@
   },
   {
     "name": "react-native-reanimated",
-    "version": "4.1.0",
+    "version": "4.8.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6781,7 +5351,7 @@
   },
   {
     "name": "react-native-safe-area-context",
-    "version": "5.7.0",
+    "version": "5.11.1",
     "licenses": [
       {
         "id": "MIT",
@@ -6792,7 +5362,7 @@
   },
   {
     "name": "react-native-screens",
-    "version": "4.9.2",
+    "version": "4.30.1",
     "licenses": [
       {
         "id": "MIT",
@@ -6803,7 +5373,7 @@
   },
   {
     "name": "react-native-svg",
-    "version": "15.15.4",
+    "version": "15.16.1",
     "licenses": [
       {
         "id": "MIT",
@@ -6836,7 +5406,7 @@
   },
   {
     "name": "react-native-worklets",
-    "version": "0.5.0",
+    "version": "0.14.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6868,28 +5438,6 @@
     "publisher": null
   },
   {
-    "name": "readline",
-    "version": "1.3.0",
-    "licenses": [
-      {
-        "id": "BSD",
-        "url": null
-      }
-    ],
-    "publisher": "craig brookes"
-  },
-  {
-    "name": "recast",
-    "version": "0.23.9",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Ben Newman"
-  },
-  {
     "name": "recyclerlistview",
     "version": "4.2.3",
     "licenses": [
@@ -6902,7 +5450,7 @@
   },
   {
     "name": "regenerate",
-    "version": "1.4.2",
+    "version": "1.5.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6913,7 +5461,7 @@
   },
   {
     "name": "regenerate-unicode-properties",
-    "version": "10.2.0",
+    "version": "10.3.0",
     "licenses": [
       {
         "id": "MIT",
@@ -6946,7 +5494,7 @@
   },
   {
     "name": "regexpu-core",
-    "version": "6.2.0",
+    "version": "6.5.4",
     "licenses": [
       {
         "id": "MIT",
@@ -6968,7 +5516,7 @@
   },
   {
     "name": "regjsparser",
-    "version": "0.12.0",
+    "version": "0.14.1",
     "licenses": [
       {
         "id": "BSD-2-Clause",
@@ -7012,28 +5560,6 @@
   },
   {
     "name": "resolve-from",
-    "version": "5.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "resolve-from",
-    "version": "3.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
-  },
-  {
-    "name": "resolve-from",
     "version": "4.0.0",
     "licenses": [
       {
@@ -7064,17 +5590,6 @@
       }
     ],
     "publisher": "Matteo Collina"
-  },
-  {
-    "name": "rimraf",
-    "version": "3.0.2",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Isaac Z. Schlueter"
   },
   {
     "name": "run-parallel",
@@ -7111,7 +5626,7 @@
   },
   {
     "name": "scheduler",
-    "version": "0.25.0",
+    "version": "0.28.0",
     "licenses": [
       {
         "id": "MIT",
@@ -7121,15 +5636,15 @@
     "publisher": null
   },
   {
-    "name": "selfsigned",
-    "version": "2.4.1",
+    "name": "semver",
+    "version": "7.8.6",
     "licenses": [
       {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
+        "id": "ISC",
+        "url": "https://spdx.org/licenses/ISC.html"
       }
     ],
-    "publisher": "José F. Romaniello"
+    "publisher": "GitHub Inc."
   },
   {
     "name": "semver",
@@ -7154,52 +5669,8 @@
     "publisher": "GitHub Inc."
   },
   {
-    "name": "semver",
-    "version": "7.7.4",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "GitHub Inc."
-  },
-  {
-    "name": "semver",
-    "version": "7.7.1",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "GitHub Inc."
-  },
-  {
-    "name": "semver",
-    "version": "7.7.3",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "GitHub Inc."
-  },
-  {
-    "name": "semver",
-    "version": "5.7.2",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "GitHub Inc."
-  },
-  {
     "name": "send",
-    "version": "0.19.0",
+    "version": "0.19.2",
     "licenses": [
       {
         "id": "MIT",
@@ -7221,7 +5692,7 @@
   },
   {
     "name": "serve-static",
-    "version": "1.16.2",
+    "version": "1.16.3",
     "licenses": [
       {
         "id": "MIT",
@@ -7262,17 +5733,6 @@
       }
     ],
     "publisher": "Fernando Rojo"
-  },
-  {
-    "name": "shallow-clone",
-    "version": "3.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jon Schlinkert"
   },
   {
     "name": "shebang-command",
@@ -7353,17 +5813,6 @@
   },
   {
     "name": "signal-exit",
-    "version": "4.1.0",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Ben Coe"
-  },
-  {
-    "name": "signal-exit",
     "version": "3.0.7",
     "licenses": [
       {
@@ -7394,17 +5843,6 @@
       }
     ],
     "publisher": "Terkel Gjervig"
-  },
-  {
-    "name": "slash",
-    "version": "3.0.0",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Sindre Sorhus"
   },
   {
     "name": "slice-ansi",
@@ -7473,28 +5911,6 @@
     "publisher": null
   },
   {
-    "name": "sprintf-js",
-    "version": "1.0.3",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      }
-    ],
-    "publisher": "Alexandru Marasteanu"
-  },
-  {
-    "name": "stack-utils",
-    "version": "2.0.6",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "James Talmage"
-  },
-  {
     "name": "stackframe",
     "version": "1.3.4",
     "licenses": [
@@ -7529,17 +5945,6 @@
   },
   {
     "name": "statuses",
-    "version": "2.0.1",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": null
-  },
-  {
-    "name": "statuses",
     "version": "2.0.2",
     "licenses": [
       {
@@ -7551,7 +5956,7 @@
   },
   {
     "name": "string_decoder",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "licenses": [
       {
         "id": "MIT",
@@ -7606,7 +6011,7 @@
   },
   {
     "name": "strnum",
-    "version": "1.1.1",
+    "version": "2.5.1",
     "licenses": [
       {
         "id": "MIT",
@@ -7617,7 +6022,7 @@
   },
   {
     "name": "supports-color",
-    "version": "7.2.0",
+    "version": "8.1.1",
     "licenses": [
       {
         "id": "MIT",
@@ -7628,7 +6033,7 @@
   },
   {
     "name": "supports-color",
-    "version": "8.1.1",
+    "version": "7.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -7650,7 +6055,7 @@
   },
   {
     "name": "terser",
-    "version": "5.39.2",
+    "version": "5.51.4",
     "licenses": [
       {
         "id": "BSD-2-Clause",
@@ -7658,17 +6063,6 @@
       }
     ],
     "publisher": "Mihai Bazon"
-  },
-  {
-    "name": "test-exclude",
-    "version": "6.0.0",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Ben Coe"
   },
   {
     "name": "throat",
@@ -7682,37 +6076,15 @@
     "publisher": "ForbesLindesay"
   },
   {
-    "name": "tiny-invariant",
-    "version": "1.3.3",
+    "name": "tinyglobby",
+    "version": "0.2.17",
     "licenses": [
       {
         "id": "MIT",
         "url": "https://spdx.org/licenses/MIT.html"
       }
     ],
-    "publisher": "Alex Reardon"
-  },
-  {
-    "name": "tmp",
-    "version": "0.2.7",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "KARASZI István"
-  },
-  {
-    "name": "tmpl",
-    "version": "1.0.5",
-    "licenses": [
-      {
-        "id": "BSD-3-Clause",
-        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-      }
-    ],
-    "publisher": "Naitik Shah"
+    "publisher": "Superchupu"
   },
   {
     "name": "to-regex-range",
@@ -7749,7 +6121,7 @@
   },
   {
     "name": "tslib",
-    "version": "2.8.1",
+    "version": "2.9.1",
     "licenses": [
       {
         "id": "0BSD",
@@ -7757,17 +6129,6 @@
       }
     ],
     "publisher": "Microsoft Corp."
-  },
-  {
-    "name": "type-detect",
-    "version": "4.0.8",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Jake Luer"
   },
   {
     "name": "type-fest",
@@ -7786,7 +6147,7 @@
   },
   {
     "name": "type-is",
-    "version": "1.6.18",
+    "version": "2.1.0",
     "licenses": [
       {
         "id": "MIT",
@@ -7797,7 +6158,7 @@
   },
   {
     "name": "typescript",
-    "version": "5.0.4",
+    "version": "6.0.3",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -7841,7 +6202,7 @@
   },
   {
     "name": "unicode-match-property-value-ecmascript",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "licenses": [
       {
         "id": "MIT",
@@ -7852,7 +6213,7 @@
   },
   {
     "name": "unicode-property-aliases-ecmascript",
-    "version": "2.1.0",
+    "version": "2.2.0",
     "licenses": [
       {
         "id": "MIT",
@@ -7961,17 +6322,6 @@
     "publisher": "Rich Harris"
   },
   {
-    "name": "walker",
-    "version": "1.0.8",
-    "licenses": [
-      {
-        "id": "Apache-2.0",
-        "url": "https://spdx.org/licenses/Apache-2.0.html"
-      }
-    ],
-    "publisher": "Naitik Shah"
-  },
-  {
     "name": "warn-once",
     "version": "0.1.1",
     "licenses": [
@@ -8006,7 +6356,7 @@
   },
   {
     "name": "websocket-driver",
-    "version": "0.8.0",
+    "version": "0.8.2",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -8017,7 +6367,7 @@
   },
   {
     "name": "websocket-extensions",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "licenses": [
       {
         "id": "Apache-2.0",
@@ -8082,52 +6432,8 @@
     "publisher": "Sindre Sorhus"
   },
   {
-    "name": "wrappy",
-    "version": "1.0.2",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "Isaac Z. Schlueter"
-  },
-  {
-    "name": "write-file-atomic",
-    "version": "5.0.1",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "GitHub Inc."
-  },
-  {
-    "name": "write-file-atomic",
-    "version": "4.0.2",
-    "licenses": [
-      {
-        "id": "ISC",
-        "url": "https://spdx.org/licenses/ISC.html"
-      }
-    ],
-    "publisher": "GitHub Inc."
-  },
-  {
     "name": "ws",
-    "version": "6.2.4",
-    "licenses": [
-      {
-        "id": "MIT",
-        "url": "https://spdx.org/licenses/MIT.html"
-      }
-    ],
-    "publisher": "Einar Otto Stangvik"
-  },
-  {
-    "name": "ws",
-    "version": "7.5.11",
+    "version": "7.5.14",
     "licenses": [
       {
         "id": "MIT",
@@ -8139,6 +6445,17 @@
   {
     "name": "ws",
     "version": "8.21.0",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Einar Otto Stangvik"
+  },
+  {
+    "name": "ws",
+    "version": "6.2.7",
     "licenses": [
       {
         "id": "MIT",
@@ -8161,6 +6478,17 @@
       }
     ],
     "publisher": "Adam Shaw"
+  },
+  {
+    "name": "xml-naming",
+    "version": "0.3.1",
+    "licenses": [
+      {
+        "id": "MIT",
+        "url": "https://spdx.org/licenses/MIT.html"
+      }
+    ],
+    "publisher": "Amit Gupta"
   },
   {
     "name": "xmlhttprequest-ssl",
@@ -8208,7 +6536,7 @@
   },
   {
     "name": "yaml",
-    "version": "2.8.3",
+    "version": "2.9.1",
     "licenses": [
       {
         "id": "ISC",
