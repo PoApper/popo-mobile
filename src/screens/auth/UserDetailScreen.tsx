@@ -40,7 +40,7 @@ const UserDetailScreen = ({navigation}: UserDetailScreenProps) => {
   const isDarkMode = useColorScheme() === 'dark';
   const {t} = useTranslation();
   const backPressCount = useRef(0);
-  const scrollRef = useRef<ScrollView>(null);
+  const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
   useScrollToTop(scrollRef);
   const [isLoading, setIsLoading] = useState(false);
   const [userDataState, setUserData] = useState<any>(null);
@@ -218,10 +218,7 @@ const UserDetailScreen = ({navigation}: UserDetailScreenProps) => {
 
   return (
     <SafeAreaView style={backgroundStyle} edges={['top', 'left', 'right']}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <ScrollView
         ref={scrollRef}
         style={styles.container}

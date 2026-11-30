@@ -48,10 +48,7 @@ const CampusShuttle: React.FC<CampusShuttleScreenProps> = ({navigation}) => {
 
   return (
     <SafeAreaView style={backgroundStyle}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <CommonHeader navigation={navigation} title={t('shuttle.title')} />
 
       <ScrollView style={styles.scrollView}>

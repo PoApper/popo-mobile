@@ -230,10 +230,7 @@ const CreatePaxiRoomScreen = ({navigation}: CreatePaxiRoomScreenProps) => {
   );
   return (
     <SafeAreaView style={{flex: 1, backgroundColor: C.bg}}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={C.bg}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <CommonHeader
         navigation={navigation}
         title={t('paxi.form.createTitle')}

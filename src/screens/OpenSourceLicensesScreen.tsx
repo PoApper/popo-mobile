@@ -38,7 +38,7 @@ const OpenSourceLicensesScreen = ({
   const openUrl = useCallback(async (url: string) => {
     try {
       await Linking.openURL(url);
-    } catch (e) {
+    } catch {
       // 열 수 없는 URL은 무시한다
     }
   }, []);
@@ -84,10 +84,7 @@ const OpenSourceLicensesScreen = ({
   return (
     <SafeAreaView
       style={[styles.safeArea, {backgroundColor: colors.background.primary}]}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={colors.background.primary}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <CommonHeader navigation={navigation} title={t('about.ossLicenses')} />
 
       <FlatList

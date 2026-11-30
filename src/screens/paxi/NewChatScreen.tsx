@@ -384,10 +384,7 @@ const NewChatScreen: React.FC<NewChatScreenProps> = ({navigation}) => {
   return (
     <SafeAreaView
       style={{backgroundColor: backgroundColor(isDarkMode), flex: 1}}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundColor(isDarkMode)}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <View
         style={[common.header, {borderBottomColor: borderColor(isDarkMode)}]}>
         <TouchableOpacity

@@ -44,7 +44,7 @@ const LoginScreen = ({navigation}: LoginScreenProps) => {
   const [error, setError] = useState<string | null>(null);
   const [showResetModal, setShowResetModal] = useState(false);
   const [resetEmail, setResetEmail] = useState('');
-  const passwordInputRef = useRef<TextInput>(null);
+  const passwordInputRef = useRef<React.ComponentRef<typeof TextInput>>(null);
   const bulkInputAt = useRef({email: 0, password: 0});
 
   const canSubmit = email.trim().length > 0 && password.length > 0;
@@ -238,10 +238,7 @@ const LoginScreen = ({navigation}: LoginScreenProps) => {
 
   return (
     <SafeAreaView style={backgroundStyle}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <View
         style={[
           styles.container,

@@ -78,10 +78,7 @@ const PaxiReportListScreen = ({navigation}: PaxiReportListScreenProps) => {
 
   return (
     <SafeAreaView style={[backgroundStyle]} edges={['top', 'left', 'right']}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <CommonHeader
         navigation={navigation}
         title={t('paxi.report.listTitle')}

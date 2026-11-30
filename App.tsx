@@ -5,7 +5,13 @@
 import React, {useCallback, useEffect, useState} from 'react';
 import {GestureHandlerRootView} from 'react-native-gesture-handler';
 import {SafeAreaProvider} from 'react-native-safe-area-context';
-import messaging from '@react-native-firebase/messaging';
+import {
+  getInitialNotification,
+  getMessaging,
+  onMessage,
+  onNotificationOpenedApp,
+  onTokenRefresh,
+} from '@react-native-firebase/messaging';
 import EncryptedStorage from 'react-native-encrypted-storage';
 import {KeyboardProvider} from 'react-native-keyboard-controller';
 
@@ -27,7 +33,7 @@ const joinAndNavigate = async (
   if (!roomUuid) return;
   try {
     await paxi_api.post(`/room/join/${roomUuid}`);
-  } catch (e) {
+  } catch {
     // 실패해도 방으로 이동은 시도
   }
 
@@ -61,7 +67,7 @@ const App = () => {
       .catch(error => console.error('[FCM] register failed:', error));
 
     // 앱을 보고 있을 때는 시스템 알림 대신 인앱 배너로 보여 준다. 그 방을 이미 보고 있으면 띄우지 않는다.
-    const unsubscribe = messaging().onMessage(remoteMessage => {
+    const unsubscribe = onMessage(getMessaging(), remoteMessage => {
       const title = remoteMessage.notification?.title;
       const roomUuid = remoteMessage.data?.roomUuid;
       const room = typeof roomUuid === 'string' ? roomUuid : undefined;
@@ -77,7 +83,8 @@ const App = () => {
     });
 
     // 백그라운드 알림 클릭(앱이 백그라운드에서 열릴 때)
-    const unsubscribeOpened = messaging().onNotificationOpenedApp(
+    const unsubscribeOpened = onNotificationOpenedApp(
+      getMessaging(),
       remoteMessage => {
         const roomUuid = remoteMessage?.data?.roomUuid;
         if (typeof roomUuid === 'string') {
@@ -87,8 +94,7 @@ const App = () => {
     );
 
     // 종료 상태에서 알림 클릭으로 실행된 경우 처리
-    messaging()
-      .getInitialNotification()
+    getInitialNotification(getMessaging())
       .then(remoteMessage => {
         const roomUuid = remoteMessage?.data?.roomUuid;
         if (typeof roomUuid === 'string') {
@@ -98,7 +104,7 @@ const App = () => {
       .catch(() => {});
 
     // FCM 토큰이 갱신되면 새 토큰을 서버에 등록
-    const unsubscribeTokenRefresh = messaging().onTokenRefresh(token => {
+    const unsubscribeTokenRefresh = onTokenRefresh(getMessaging(), token => {
       isLoggedIn()
         .then(async loggedIn => {
           if (loggedIn) {

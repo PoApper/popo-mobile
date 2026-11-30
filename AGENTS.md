@@ -4,7 +4,7 @@
 
 ## Purpose
 
-POPO Mobile은 POSTECH 학생용 캠퍼스 서비스 React Native 앱이다. 장소/장비 예약, 동아리·학생회 정보, 셔틀 시간표, 실시간 채팅 기반 택시 합승(Paxi), 푸시 알림 기능을 제공한다. React Native 0.78, TypeScript, React 19 기반.
+POPO Mobile은 POSTECH 학생용 캠퍼스 서비스 React Native 앱이다. 장소/장비 예약, 동아리·학생회 정보, 셔틀 시간표, 실시간 채팅 기반 택시 합승(Paxi), 푸시 알림 기능을 제공한다. React Native 0.88, TypeScript, React 19 기반.
 
 ## Key Files
 
@@ -60,7 +60,7 @@ POPO Mobile은 POSTECH 학생용 캠퍼스 서비스 React Native 앱이다. 장
 
 ### External
 
-- React Native 0.78 — 모바일 프레임워크
+- React Native 0.88 — 모바일 프레임워크
 - React 19 — UI 라이브러리
 - TypeScript — 타입 안전성
 - Axios — HTTP 클라이언트

@@ -103,10 +103,7 @@ const StudentAssociationDetailScreen: React.FC<
 
   return (
     <SafeAreaView style={backgroundStyle}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       {/* 상세 조회 키가 한글 이름이라 라우트 파라미터는 두고, 헤더만 받은 데이터로 바꾼다. */}
       <CommonHeader
         navigation={navigation}

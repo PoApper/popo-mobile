@@ -1,11 +1,11 @@
 buildscript {
     ext {
-        buildToolsVersion = "36.1.0"
+        buildToolsVersion = "37.0.0"
         minSdkVersion = 24
-        compileSdkVersion = 36
+        compileSdkVersion = 37
         targetSdkVersion = 36
         ndkVersion = "27.1.12297006"
-        kotlinVersion = "2.0.21"
+        kotlinVersion = "2.2.0"
         cmakeVersion = "3.22.1"
     }
     repositories {
@@ -18,6 +18,12 @@ buildscript {
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
         classpath("com.google.gms:google-services:4.4.2") // Firebase
     }
+}
+
+// @react-native-cookies/cookies 6.2.1(마지막 배포 2021년)이 Gradle 9에서 사라진 jcenter()를 호출해 빌드가 깨진다.
+// 라이브러리를 바꾸기 전까지 mavenCentral()로 돌려 준다.
+allprojects {
+    repositories.ext.jcenter = { repositories.mavenCentral() }
 }
 
 apply plugin: "com.facebook.react.rootproject"
