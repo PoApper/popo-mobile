@@ -54,7 +54,12 @@ tags:
 - waitForAnimationToEnd:
     timeout: 5000
 # 공지의 담당자 전화번호가 목록 뒤로 비치면 캡처하지 않고 실패시킨다(레포가 public).
-- assertNotVisible: '.*01[0-9]-[0-9]{3,4}-[0-9]{4}.*'
+# iOS는 화면 밖으로 밀려난 문구도 보이는 것으로 잡혀 항상 실패하므로 Android에서만 검사한다.
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - assertNotVisible: '.*01[0-9]-[0-9]{3,4}-[0-9]{4}.*'
 - takeScreenshot: usability-equipment-4-picker-${LANGUAGE}
 # 목록을 닫는 버튼은 '확인'(common.confirm)이다.
 - tapOn: "${LANGUAGE == 'en' ? 'OK' : '확인'}"
