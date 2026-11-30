@@ -1,4 +1,4 @@
-import messaging from '@react-native-firebase/messaging';
+import {getMessaging, getToken} from '@react-native-firebase/messaging';
 
 import paxi_api from './paxi_api';
 import {getFCMToken} from './firebase';
@@ -21,7 +21,7 @@ export const registerPushKey = async (token?: string) => {
 // 인증 쿠키가 필요하므로 토큰을 지우기 전에 호출해야 하며, 실패해도 로그아웃은 막지 않는다.
 export const unregisterPushKey = async () => {
   try {
-    const key = await messaging().getToken();
+    const key = await getToken(getMessaging());
     await paxi_api.delete('/push/key', {params: {key}});
   } catch (error) {
     console.error('[FCM] unregister failed:', error);
