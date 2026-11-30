@@ -193,10 +193,7 @@ const PaxiRoomListScreen = ({navigation}: PaxiRoomListScreenProps) => {
 
   return (
     <SafeAreaView style={[backgroundStyle]} edges={['top', 'left', 'right']}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <Text
         style={{
           color: textColor,

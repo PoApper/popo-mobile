@@ -97,10 +97,7 @@ const ClubScreen: React.FC<ClubScreenProps> = ({navigation}) => {
 
   return (
     <SafeAreaView style={backgroundStyle}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <CommonHeader navigation={navigation} title={t('club.title')} />
 
       <ScrollView

@@ -135,10 +135,7 @@ const ReservationScreen = ({navigation}: ReservationScreenProps) => {
 
   return (
     <SafeAreaView style={backgroundStyle} edges={['top', 'left', 'right']}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <View style={{flex: 0}}>
         <Text
           style={{

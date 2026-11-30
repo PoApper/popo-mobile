@@ -25,10 +25,7 @@ const LandingScreen = ({navigation}: LandingScreenProps) => {
 
   return (
     <SafeAreaView style={backgroundStyle}>
-      <StatusBar
-        barStyle="light-content"
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle="light-content" />
       <View style={styles.container}>
         <Image
           source={require('../../assets/icon/POPO_typography_bg_removed_cropped.png')}

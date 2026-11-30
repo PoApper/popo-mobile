@@ -98,10 +98,7 @@ const DeveloperPage = ({navigation}: DeveloperPageProps) => {
 
   return (
     <SafeAreaView style={backgroundStyle}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <CommonHeader navigation={navigation} title="개발자 정보" />
 
       <ScrollView style={styles.container}>

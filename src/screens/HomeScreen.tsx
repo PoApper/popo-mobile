@@ -214,10 +214,7 @@ const HomeScreen = ({navigation}: HomeScreenProps) => {
 
   return (
     <SafeAreaView style={backgroundStyle}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <ScrollView ref={scrollRef} style={styles.container}>
         {/* D-day 정보 */}
         <DdayInfoBox />

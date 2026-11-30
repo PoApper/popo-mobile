@@ -111,10 +111,7 @@ const BenefitsScreen: React.FC<BenefitsScreenProps> = ({navigation}) => {
 
   return (
     <SafeAreaView style={backgroundStyle}>
-      <StatusBar
-        barStyle={isDarkMode ? 'light-content' : 'dark-content'}
-        backgroundColor={backgroundStyle.backgroundColor}
-      />
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <CommonHeader navigation={navigation} title={t('benefits.title')} />
 
       <View style={styles.typeNav}>
