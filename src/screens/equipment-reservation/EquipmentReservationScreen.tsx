@@ -126,7 +126,7 @@ const EquipmentReservationScreen = ({
           ),
         );
         setEquipmentList(sorted);
-      } catch (e) {
+      } catch {
         setEquipmentList([]);
       } finally {
         setLoading(false);
