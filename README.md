@@ -5,7 +5,9 @@
 
 ## 가이드
 
-[모바일 온보딩 가이드](https://docs.google.com/document/d/1C1s7IaPpp15jBgNyjjILGEaj8Z3KVOKeSJ1uovLf53A/edit?tab=t.0)를 읽어주세요
+처음 맡았다면 [온보딩·인수인계 가이드](./docs/getting-started.md)부터 읽어주세요. 받아야 할 권한·파일, 환경 설치, 테스트 트랙 제출까지의 실습 순서, 현재 진행 중인 일이 정리되어 있습니다.
+
+스토어 콘솔·Xcode 화면 스크린샷은 예전 [Google Docs 가이드](https://docs.google.com/document/d/1C1s7IaPpp15jBgNyjjILGEaj8Z3KVOKeSJ1uovLf53A/edit?tab=t.0)에 있습니다. 버전 숫자와 절차는 이 저장소 문서가 기준입니다.
 
 ## 사전 요구사항
 
@@ -41,7 +43,7 @@ iOS는 처음 받았거나 `package.json`이 바뀐 뒤에는 `cd ios && pod ins
 
 프로덕션 서버에 붙이려면 `npm run android:prod`를 씁니다. iOS는 현재 불가능합니다.
 다만, 에뮬레이션 환경은 실 기기와 동작 방식이 다르므로 에뮬레이션 환경에서는 간단하게 개발 환경에 붙여서 확인하고, 실 서버 타겟으로 빌드한 뒤 각 스토어 테스트 환경에 배포 후 실 기기에서 테스트하기를 권장합니다.
-배포 방법은 [모바일 온보딩 가이드](https://docs.google.com/document/d/1C1s7IaPpp15jBgNyjjILGEaj8Z3KVOKeSJ1uovLf53A/edit?tab=t.0) 참고
+테스트 트랙(TestFlight, Closed testing) 제출 방법은 [온보딩 가이드 3-4](./docs/getting-started.md#3-4-테스트-트랙에-제출하기) 참고
 
 플랫폼별 상세는 각 문서를 참고하세요.
 
